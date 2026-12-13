@@ -1,0 +1,10 @@
+{"kind":"O","text":"Invoking (initial): vue-tsc -b && vite build \n"}
+{"kind":"O","text":"\u001b[36mvite v6.4.6 \u001b[32mbuilding for production...\u001b[36m\u001b[39m\n"}
+{"kind":"O","text":"transforming...\n"}
+{"kind":"O","text":"\u001b[32m✓\u001b[39m 20 modules transformed.\n"}
+{"kind":"O","text":"rendering chunks...\n"}
+{"kind":"O","text":"computing gzip size...\n"}
+{"kind":"O","text":"\u001b[2mdist/\u001b[22m\u001b[32mindex.html                 \u001b[39m\u001b[1m\u001b[2m 0.52 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  0.31 kB\u001b[22m\n"}
+{"kind":"O","text":"\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[35mindex-UdvnZh6r.css  \u001b[39m\u001b[1m\u001b[2m 1.26 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip:  0.64 kB\u001b[22m\n"}
+{"kind":"O","text":"\u001b[2mdist/\u001b[22m\u001b[2massets/\u001b[22m\u001b[36mindex-Cc2YQuAl.js   \u001b[39m\u001b[1m\u001b[2m67.76 kB\u001b[22m\u001b[1m\u001b[22m\u001b[2m │ gzip: 27.03 kB\u001b[22m\n"}
+{"kind":"O","text":"\u001b[32m✓ built in 383ms\u001b[39m\n"}

@@ -1,0 +1,8 @@
+[
+  {
+    "policyName": "monorepo-policy",
+    "definitionName": "lockStepVersion",
+    "version": "1.0.1",
+    "nextBump": "patch"
+  }
+]

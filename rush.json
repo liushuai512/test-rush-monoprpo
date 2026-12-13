@@ -1,0 +1,45 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/rush/v5/rush.schema.json",
+  "rushVersion": "5.182.1",
+  "pnpmVersion": "9.15.9",
+  "nodeSupportedVersionRange": ">=24.22.1 <25.0.0",
+  "gitPolicy": {},
+
+  "repository": {},
+
+  "eventHooks": {
+    "preRushInstall": [],
+
+    "postRushInstall": [],
+
+    "preRushBuild": [],
+
+    "postRushBuild": [],
+
+    "preRushx": [],
+
+    "postRushx": []
+  },
+  "variants": [],
+
+  "projects": [
+    {
+      "packageName": "@ls/apis",
+      "projectFolder": "packages/apis",
+      "versionPolicyName": "monorepo-policy"
+    },
+    {
+      "packageName": "@ls/utils",
+      "projectFolder": "packages/utils",
+      "versionPolicyName": "monorepo-policy"
+    },
+    {
+      "packageName": "@ls/vite-project",
+      "projectFolder": "packages/vite-project"
+    },
+    {
+      "packageName": "@ls/logger",
+      "projectFolder": "packages/logger"
+    }
+  ]
+}

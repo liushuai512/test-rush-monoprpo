@@ -1,0 +1,13 @@
+packages:
+  # packages/ 直接子目录中的所有包
+  - "packages/*"
+  # components/ 子目录中的所有包
+  - "components/**"
+  # utils/ 公共工具函数
+  - "utils/**"
+  # apis/ 公共接口
+  - "apis/**"
+  # 排除测试目录中的包
+  - "!**/test/**"
+allowBuilds:
+  esbuild: false
