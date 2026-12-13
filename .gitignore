@@ -38,7 +38,13 @@ bower_components
 build/Release
 
 # Dependency directories
-node_modules/
+
+# Rush 临时目录与构建产物
+common/temp/
+common/deploy/
+**/.rush/temp/
+packages/*/dist/
+*.build.logodules/
 jspm_packages/
 
 # Snowpack dependency directory (https://snowpack.dev/)
